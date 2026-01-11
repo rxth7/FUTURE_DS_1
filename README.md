@@ -74,6 +74,9 @@ The raw data was cleaned and organized using **Power Query** in Power BI by:
 
 ---
 
+---
+
+## 📁 Repository Structure
 FUTURE_DS_01/
 │
 ├── data/
@@ -86,7 +89,3 @@ FUTURE_DS_01/
 │ └── dashboard.png
 │
 └── README.md
-
----
-
-## 📁 Repository Structure
