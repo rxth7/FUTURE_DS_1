@@ -1,0 +1,151 @@
+Order ID,Order Date,Ship Date,Category,Sub-Category,Product Name,Region,Sales,Quantity,Profit
+CA-2019-1001,2021-05-19,2021-05-24,Office Supplies,Paper,A4 Paper Pack,Central,4158.14,5,727.57
+CA-2019-1002,2021-03-20,2021-03-24,Technology,Phones,Smartphone,East,13511.85,1,2008.02
+CA-2019-1003,2020-02-24,2020-03-01,Furniture,Bookcases,Steel Bookcase,East,18856.06,6,3180.2
+CA-2019-1004,2019-08-24,2019-08-29,Technology,Laptops,Business Laptop,East,21209.63,10,4183.59
+CA-2019-1005,2020-02-23,2020-02-27,Furniture,Chairs,Executive Chair,South,6748.05,3,1447.61
+CA-2019-1006,2020-03-02,2020-03-08,Office Supplies,Storage,File Box,South,22162.94,7,6545.07
+CA-2019-1007,2019-10-30,2019-11-05,Technology,Accessories,Mouse,West,18143.4,2,4640.22
+CA-2019-1008,2020-04-26,2020-05-03,Technology,Laptops,Business Laptop,West,3003.92,1,604.1
+CA-2019-1009,2020-05-29,2020-06-05,Office Supplies,Paper,A4 Paper Pack,Central,12500.26,9,1066.27
+CA-2019-1010,2020-06-05,2020-06-11,Technology,Accessories,Mouse,West,12799.64,9,3469.13
+CA-2019-1011,2019-06-12,2019-06-19,Technology,Phones,Feature Phone,Central,7752.74,6,792.05
+CA-2019-1012,2021-02-25,2021-02-28,Furniture,Tables,Conference Table,South,23907.37,3,2891.98
+CA-2019-1013,2020-04-29,2020-05-04,Office Supplies,Storage,File Box,Central,21940.58,3,3991.1
+CA-2019-1014,2019-06-01,2019-06-04,Technology,Laptops,Business Laptop,East,16049.17,10,3086.56
+CA-2019-1015,2020-08-25,2020-09-01,Office Supplies,Binders,Binder Set,Central,16943.46,10,4016.64
+CA-2019-1016,2020-09-23,2020-09-26,Technology,Phones,Feature Phone,East,11646.54,8,1294.81
+CA-2019-1017,2019-08-03,2019-08-10,Technology,Accessories,USB Cable,Central,1034.84,8,180.04
+CA-2019-1018,2021-06-10,2021-06-12,Furniture,Tables,Conference Table,South,19895.43,7,4970.91
+CA-2019-1019,2020-01-21,2020-01-26,Office Supplies,Binders,Binder Set,East,15613.72,6,3124.7
+CA-2019-1020,2020-08-12,2020-08-15,Technology,Accessories,Mouse,Central,12611.38,4,2643.99
+CA-2019-1021,2020-12-26,2020-12-28,Office Supplies,Storage,File Box,Central,14711.74,9,4092.88
+CA-2019-1022,2020-12-01,2020-12-04,Furniture,Bookcases,Steel Bookcase,Central,11005.28,6,658.22
+CA-2019-1023,2021-05-07,2021-05-14,Office Supplies,Binders,Binder Set,Central,3864.13,7,1120.33
+CA-2019-1024,2021-01-04,2021-01-07,Technology,Accessories,USB Cable,Central,9629.41,5,869.29
+CA-2019-1025,2021-01-20,2021-01-26,Technology,Laptops,Business Laptop,East,19926.1,7,5696.53
+CA-2019-1026,2020-08-05,2020-08-12,Technology,Phones,Feature Phone,West,8508.74,7,1601.61
+CA-2019-1027,2020-11-22,2020-11-29,Furniture,Chairs,Executive Chair,West,9329.07,7,695.39
+CA-2019-1028,2019-11-22,2019-11-28,Technology,Accessories,Mouse,East,18696.31,10,2239.28
+CA-2019-1029,2021-01-31,2021-02-06,Technology,Accessories,Keyboard,East,19847.23,9,2166.44
+CA-2019-1030,2020-02-23,2020-02-28,Office Supplies,Binders,Binder Set,Central,16398.87,1,2474.93
+CA-2019-1031,2020-01-27,2020-02-01,Technology,Laptops,Business Laptop,Central,20624.26,7,5834.5
+CA-2019-1032,2020-08-25,2020-08-29,Technology,Laptops,Business Laptop,South,20018.64,3,2552.52
+CA-2019-1033,2021-04-13,2021-04-19,Technology,Laptops,Business Laptop,West,19803.49,8,5845.29
+CA-2019-1034,2019-08-19,2019-08-26,Technology,Phones,Feature Phone,West,12535.01,7,3591.43
+CA-2019-1035,2020-08-10,2020-08-12,Office Supplies,Paper,A4 Paper Pack,South,9461.06,10,1222.23
+CA-2019-1036,2020-03-16,2020-03-18,Technology,Laptops,Business Laptop,West,20288.03,9,4740.12
+CA-2019-1037,2020-06-16,2020-06-20,Technology,Phones,Smartphone,South,22921.48,3,3047.63
+CA-2019-1038,2020-09-17,2020-09-24,Office Supplies,Storage,File Box,South,19546.11,4,5232.06
+CA-2019-1039,2019-05-10,2019-05-17,Technology,Phones,Feature Phone,West,594.8,2,94.09
+CA-2019-1040,2019-05-16,2019-05-20,Office Supplies,Paper,A4 Paper Pack,West,4885.12,4,998.17
+CA-2019-1041,2019-02-06,2019-02-11,Office Supplies,Paper,A4 Paper Pack,Central,6260.67,5,1038.49
+CA-2019-1042,2020-06-30,2020-07-02,Office Supplies,Binders,Binder Set,Central,13158.11,5,3738.46
+CA-2019-1043,2021-02-25,2021-03-03,Technology,Laptops,Business Laptop,East,5545.39,5,1495.58
+CA-2019-1044,2021-03-13,2021-03-15,Furniture,Bookcases,Steel Bookcase,Central,9953.3,1,1658.6
+CA-2019-1045,2019-11-27,2019-12-04,Office Supplies,Storage,File Box,West,17950.04,5,2854.2
+CA-2019-1046,2019-03-22,2019-03-28,Office Supplies,Paper,A4 Paper Pack,East,17716.8,7,4679.71
+CA-2019-1047,2020-12-09,2020-12-12,Technology,Phones,Feature Phone,East,21223.11,8,4467.74
+CA-2019-1048,2021-03-31,2021-04-04,Technology,Accessories,Keyboard,East,1101.69,3,89.25
+CA-2019-1049,2021-05-18,2021-05-23,Technology,Laptops,Business Laptop,Central,13692.5,4,1188.24
+CA-2019-1050,2020-05-02,2020-05-09,Technology,Laptops,Business Laptop,South,12476.07,2,3511.57
+CA-2019-1051,2021-05-31,2021-06-05,Furniture,Bookcases,Steel Bookcase,East,17195.81,9,1847.79
+CA-2019-1052,2019-03-25,2019-03-31,Technology,Laptops,Business Laptop,Central,10229.64,9,2204.39
+CA-2019-1053,2019-12-27,2020-01-02,Technology,Accessories,Keyboard,South,22845.88,6,6698.83
+CA-2019-1054,2019-01-28,2019-01-30,Office Supplies,Paper,A4 Paper Pack,South,23905.39,8,2613.28
+CA-2019-1055,2020-04-19,2020-04-23,Furniture,Bookcases,Steel Bookcase,East,15540.48,9,3050.31
+CA-2019-1056,2019-01-28,2019-01-31,Technology,Laptops,Business Laptop,South,21266.15,4,5486.95
+CA-2019-1057,2021-05-09,2021-05-14,Furniture,Tables,Wooden Table,East,11803.31,9,2349.08
+CA-2019-1058,2019-07-22,2019-07-25,Furniture,Bookcases,Steel Bookcase,Central,12520.43,9,3121.89
+CA-2019-1059,2019-09-16,2019-09-23,Technology,Phones,Feature Phone,Central,17393.47,10,5091.07
+CA-2019-1060,2021-01-06,2021-01-10,Office Supplies,Paper,A4 Paper Pack,West,12626.74,3,1434.58
+CA-2019-1061,2019-08-04,2019-08-11,Technology,Phones,Smartphone,Central,19900.96,10,4780.15
+CA-2019-1062,2019-04-08,2019-04-15,Furniture,Chairs,Office Chair,East,16696.43,9,4017.65
+CA-2019-1063,2019-05-07,2019-05-11,Furniture,Tables,Conference Table,West,3477.02,1,508.33
+CA-2019-1064,2019-01-04,2019-01-08,Technology,Laptops,Business Laptop,Central,3182.09,10,249.68
+CA-2019-1065,2021-01-09,2021-01-11,Furniture,Bookcases,Steel Bookcase,West,17106.0,1,2650.16
+CA-2019-1066,2020-09-12,2020-09-16,Furniture,Chairs,Office Chair,West,9457.25,10,2421.66
+CA-2019-1067,2021-05-24,2021-05-30,Office Supplies,Binders,Binder Set,Central,12098.17,8,2869.87
+CA-2019-1068,2021-01-03,2021-01-06,Office Supplies,Storage,File Box,East,22782.68,7,5573.14
+CA-2019-1069,2021-06-05,2021-06-10,Furniture,Bookcases,Steel Bookcase,South,18808.44,2,2323.44
+CA-2019-1070,2020-04-28,2020-04-30,Furniture,Bookcases,Steel Bookcase,East,7866.1,4,1969.96
+CA-2019-1071,2020-02-14,2020-02-17,Office Supplies,Storage,File Box,West,12607.67,4,2945.6
+CA-2019-1072,2021-03-29,2021-04-05,Office Supplies,Binders,Binder Set,West,600.73,9,92.62
+CA-2019-1073,2020-05-02,2020-05-04,Office Supplies,Paper,A4 Paper Pack,East,2220.54,2,192.34
+CA-2019-1074,2020-06-05,2020-06-09,Technology,Accessories,Keyboard,Central,10725.19,6,937.54
+CA-2019-1075,2019-07-17,2019-07-22,Technology,Accessories,USB Cable,West,16266.92,4,2118.55
+CA-2019-1076,2019-02-11,2019-02-15,Furniture,Bookcases,Steel Bookcase,East,20084.73,6,1221.98
+CA-2019-1077,2021-03-03,2021-03-05,Furniture,Chairs,Executive Chair,South,18161.48,2,5202.92
+CA-2019-1078,2021-02-26,2021-03-04,Furniture,Chairs,Office Chair,West,3942.05,7,269.51
+CA-2019-1079,2019-07-31,2019-08-04,Technology,Laptops,Business Laptop,East,12634.35,6,1345.68
+CA-2019-1080,2020-03-09,2020-03-16,Furniture,Chairs,Executive Chair,South,10921.89,3,595.91
+CA-2019-1081,2019-11-12,2019-11-14,Furniture,Chairs,Executive Chair,West,4969.28,8,967.08
+CA-2019-1082,2021-06-11,2021-06-18,Technology,Phones,Smartphone,South,15042.16,2,1082.07
+CA-2019-1083,2019-12-03,2019-12-06,Furniture,Chairs,Executive Chair,West,24906.26,2,5562.28
+CA-2019-1084,2019-01-02,2019-01-08,Furniture,Bookcases,Steel Bookcase,West,18375.96,1,3128.59
+CA-2019-1085,2019-09-16,2019-09-23,Furniture,Chairs,Executive Chair,West,2302.64,8,239.27
+CA-2019-1086,2020-02-10,2020-02-12,Office Supplies,Paper,A4 Paper Pack,Central,11655.99,6,3401.7
+CA-2019-1087,2020-11-26,2020-11-29,Furniture,Chairs,Executive Chair,South,13027.63,1,2551.39
+CA-2019-1088,2019-12-14,2019-12-18,Furniture,Bookcases,Steel Bookcase,West,3092.8,8,640.06
+CA-2019-1089,2019-04-19,2019-04-21,Office Supplies,Storage,File Box,East,17701.31,7,2642.88
+CA-2019-1090,2019-04-19,2019-04-23,Technology,Accessories,Keyboard,Central,21018.48,6,3094.81
+CA-2019-1091,2020-07-05,2020-07-11,Office Supplies,Binders,Binder Set,East,12923.88,8,3779.18
+CA-2019-1092,2021-03-02,2021-03-06,Technology,Accessories,Keyboard,South,13370.34,7,3874.89
+CA-2019-1093,2021-04-12,2021-04-15,Furniture,Tables,Wooden Table,South,20106.35,10,5006.84
+CA-2019-1094,2021-03-22,2021-03-29,Furniture,Bookcases,Steel Bookcase,Central,24993.62,6,5754.73
+CA-2019-1095,2020-11-30,2020-12-03,Office Supplies,Paper,A4 Paper Pack,South,8509.85,1,503.91
+CA-2019-1096,2020-12-26,2021-01-01,Furniture,Tables,Wooden Table,South,3000.11,2,553.67
+CA-2019-1097,2020-12-03,2020-12-10,Office Supplies,Binders,Binder Set,Central,20433.25,9,4964.29
+CA-2019-1098,2019-07-20,2019-07-24,Technology,Accessories,USB Cable,West,19596.46,1,2371.13
+CA-2019-1099,2019-10-15,2019-10-21,Technology,Laptops,Business Laptop,South,10934.56,5,2886.65
+CA-2019-1100,2019-04-29,2019-05-04,Office Supplies,Paper,A4 Paper Pack,East,18859.36,9,4058.17
+CA-2019-1101,2019-02-08,2019-02-14,Furniture,Bookcases,Steel Bookcase,East,24315.13,4,3147.89
+CA-2019-1102,2020-12-20,2020-12-27,Office Supplies,Storage,File Box,East,21647.74,3,3096.88
+CA-2019-1103,2020-06-13,2020-06-18,Furniture,Tables,Wooden Table,South,1137.93,8,323.95
+CA-2019-1104,2019-12-10,2019-12-13,Furniture,Tables,Wooden Table,East,1750.91,3,131.72
+CA-2019-1105,2019-12-06,2019-12-08,Office Supplies,Storage,File Box,Central,1494.89,6,163.85
+CA-2019-1106,2020-03-30,2020-04-01,Furniture,Chairs,Executive Chair,South,18775.02,7,2309.29
+CA-2019-1107,2020-02-17,2020-02-20,Furniture,Chairs,Office Chair,Central,15096.53,6,2376.99
+CA-2019-1108,2019-03-25,2019-03-28,Furniture,Chairs,Office Chair,Central,11112.06,5,2946.26
+CA-2019-1109,2020-10-24,2020-10-29,Technology,Accessories,Mouse,East,21119.53,9,1662.2
+CA-2019-1110,2021-04-25,2021-05-02,Furniture,Bookcases,Steel Bookcase,South,16257.76,6,1505.14
+CA-2019-1111,2020-06-23,2020-06-30,Technology,Phones,Smartphone,West,19005.48,4,4483.65
+CA-2019-1112,2021-05-01,2021-05-06,Technology,Accessories,Mouse,East,21392.37,6,3711.47
+CA-2019-1113,2020-09-02,2020-09-07,Office Supplies,Binders,Binder Set,West,19741.81,1,3997.0
+CA-2019-1114,2019-11-12,2019-11-18,Furniture,Tables,Conference Table,Central,1172.62,6,189.45
+CA-2019-1115,2019-11-04,2019-11-08,Office Supplies,Paper,A4 Paper Pack,South,20108.4,5,4351.38
+CA-2019-1116,2019-12-11,2019-12-16,Technology,Accessories,Mouse,South,21806.84,1,2994.27
+CA-2019-1117,2019-08-11,2019-08-13,Technology,Accessories,Keyboard,East,15502.64,1,1884.9
+CA-2019-1118,2019-04-21,2019-04-27,Office Supplies,Binders,Binder Set,South,12796.61,9,3126.62
+CA-2019-1119,2019-08-22,2019-08-28,Office Supplies,Paper,A4 Paper Pack,West,22043.64,1,3738.92
+CA-2019-1120,2020-08-04,2020-08-11,Technology,Accessories,Mouse,South,6758.22,9,1836.65
+CA-2019-1121,2021-05-22,2021-05-28,Technology,Accessories,USB Cable,West,16049.54,5,2877.04
+CA-2019-1122,2019-09-27,2019-09-30,Furniture,Bookcases,Steel Bookcase,South,21640.07,9,4923.82
+CA-2019-1123,2020-05-16,2020-05-23,Technology,Accessories,Mouse,East,9730.56,10,2875.65
+CA-2019-1124,2020-07-03,2020-07-09,Technology,Phones,Smartphone,Central,6869.05,3,867.96
+CA-2019-1125,2020-08-12,2020-08-19,Office Supplies,Paper,A4 Paper Pack,South,4969.92,2,876.01
+CA-2019-1126,2020-09-23,2020-09-30,Technology,Laptops,Business Laptop,West,22697.26,3,4119.16
+CA-2019-1127,2020-04-20,2020-04-25,Office Supplies,Storage,File Box,South,18446.94,6,2446.41
+CA-2019-1128,2019-04-22,2019-04-28,Technology,Accessories,USB Cable,East,17357.34,8,1186.45
+CA-2019-1129,2019-10-27,2019-10-29,Furniture,Tables,Conference Table,South,4637.58,8,1288.18
+CA-2019-1130,2019-11-06,2019-11-08,Technology,Phones,Smartphone,Central,6117.46,3,1640.74
+CA-2019-1131,2019-12-02,2019-12-08,Office Supplies,Paper,A4 Paper Pack,Central,3157.49,5,445.65
+CA-2019-1132,2019-01-08,2019-01-15,Furniture,Tables,Conference Table,Central,13451.49,8,3954.01
+CA-2019-1133,2021-01-20,2021-01-26,Furniture,Chairs,Office Chair,South,11849.13,10,2873.14
+CA-2019-1134,2021-02-01,2021-02-03,Furniture,Bookcases,Steel Bookcase,East,11838.66,4,1961.82
+CA-2019-1135,2019-06-23,2019-06-30,Technology,Phones,Smartphone,Central,22806.14,2,2566.38
+CA-2019-1136,2021-03-06,2021-03-13,Office Supplies,Storage,File Box,East,18290.09,10,1855.38
+CA-2019-1137,2019-06-26,2019-06-29,Office Supplies,Binders,Binder Set,Central,20773.13,8,4439.62
+CA-2019-1138,2020-09-27,2020-10-03,Office Supplies,Storage,File Box,East,17315.27,6,5130.63
+CA-2019-1139,2021-05-01,2021-05-06,Technology,Phones,Smartphone,South,11172.97,1,2538.51
+CA-2019-1140,2019-02-24,2019-03-01,Technology,Accessories,Mouse,South,9221.24,8,2110.29
+CA-2019-1141,2020-05-01,2020-05-04,Office Supplies,Binders,Binder Set,South,13966.2,9,2814.16
+CA-2019-1142,2020-05-25,2020-05-29,Technology,Phones,Smartphone,West,3517.81,8,337.2
+CA-2019-1143,2019-12-12,2019-12-17,Furniture,Tables,Conference Table,South,11261.83,6,2166.46
+CA-2019-1144,2019-07-17,2019-07-21,Technology,Accessories,Keyboard,South,9940.12,10,2395.42
+CA-2019-1145,2021-03-30,2021-04-01,Furniture,Tables,Conference Table,South,22707.4,7,6795.25
+CA-2019-1146,2020-06-14,2020-06-21,Technology,Accessories,Keyboard,West,16067.42,4,2765.54
+CA-2019-1147,2020-04-13,2020-04-18,Office Supplies,Binders,Binder Set,East,22378.32,8,4615.29
+CA-2019-1148,2021-03-25,2021-03-30,Office Supplies,Binders,Binder Set,West,23339.45,5,4978.41
+CA-2019-1149,2019-12-08,2019-12-10,Furniture,Tables,Wooden Table,West,19954.5,7,4889.13
+CA-2019-1150,2020-02-12,2020-02-17,Technology,Accessories,USB Cable,South,5949.46,8,1003.52
